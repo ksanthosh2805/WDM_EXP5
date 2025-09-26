@@ -109,13 +109,18 @@ if __name__ == "__main__":
 ```
 ### Output:
 
+#### Query - python and programming
 <img width="1367" height="320" alt="Screenshot 2025-09-26 104533" src="https://github.com/user-attachments/assets/ace5056e-c5a6-47eb-ad42-dce34dd4cd2e" />
 
+#### Query - python or information
 <img width="1351" height="315" alt="Screenshot 2025-09-26 104600" src="https://github.com/user-attachments/assets/4bf93cfc-d07c-4afa-9884-3833dc0ee032" />
 
+#### Query - boolean not information
 <img width="1331" height="322" alt="Screenshot 2025-09-26 104453" src="https://github.com/user-attachments/assets/2a2a12cf-72dc-403c-ae51-6fea6d7d6558" />
 
 
 
 
 ### Result:
+
+Thus the python program for Information Retrieval Using Boolean Model in Python is executed successfully.
